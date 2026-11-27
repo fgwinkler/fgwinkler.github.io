@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fabian G. Winkler – Wirtschaftsinformatik · Data Analytics · Köln</title>
+<meta name="description" content="Fabian G. Winkler – Wirtschaftsinformatiker mit Fokus auf Data Analytics, digitale Werbung und Web. Ad Manager bei MedCon Health Contents, Köln.">
+<meta property="og:title" content="Fabian G. Winkler">
+<meta property="og:description" content="Wirtschaftsinformatik · Data Analytics · Ad Management · Köln">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fabiangwinkler.com/">
+<meta name="theme-color" content="#ff4d00">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Ctext x='8' y='50' font-family='Arial Black,Arial' font-weight='900' font-size='44' fill='%23fff'%3EF%3C/text%3E%3Crect x='42' y='38' width='12' height='12' fill='%23ff4d00'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--ink:#0a0a0a;--muted:#6e6e6e;--soft:#d6d6d6;--line:#0a0a0a;--sig:#ff4d00;--inv:#ffffff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0b0b0b;--ink:#f2f2f2;--muted:#9a9a9a;--soft:#2a2a2a;--line:#f2f2f2;--inv:#0b0b0b}}
+:root[data-theme="dark"]{--bg:#0b0b0b;--ink:#f2f2f2;--muted:#9a9a9a;--soft:#2a2a2a;--line:#f2f2f2;--inv:#0b0b0b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.5 Archivo,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--sig);color:#fff}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:2px solid var(--line)}
+nav .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;align-items:center;height:60px}
+nav .menu{grid-column:span 2;display:flex;gap:22px}
+nav a:hover{color:var(--sig)}
+nav .r{display:flex;justify-content:flex-end;gap:16px;align-items:center}
+.tbtn{background:none;border:2px solid var(--line);color:var(--ink);font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;padding:5px 9px;cursor:pointer}
+.tbtn:hover{background:var(--sig);border-color:var(--sig);color:#fff}
+
+/* hero */
+.hero{padding:48px 0 0;border-bottom:2px solid var(--line)}
+.hero-top{display:flex;justify-content:space-between;margin-bottom:20px}
+.avail{display:inline-flex;align-items:center;gap:8px}
+.avail i{width:9px;height:9px;background:var(--sig);display:inline-block;animation:bl 1.4s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+h1{font-weight:900;font-size:clamp(60px,15.5vw,214px);line-height:.82;letter-spacing:-.06em;text-transform:uppercase}
+h1 .o{color:var(--sig)}
+.hero-row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px;padding:22px 0 26px;border-top:2px solid var(--line)}
+.hero-row .big{grid-column:span 2;font-size:clamp(20px,2.4vw,28px);font-weight:500;line-height:1.22;letter-spacing:-.02em}
+.hl{background:var(--sig);color:#fff;padding:0 6px;font-weight:700;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.photo{aspect-ratio:1;background:var(--soft);overflow:hidden;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.1);transition:filter .4s}
+.photo:hover img{filter:none}
+.photo .cap{position:absolute;left:0;bottom:0;background:var(--sig);color:#fff;padding:6px 10px}
+.cta{display:flex;flex-direction:column;gap:8px}
+.cta a{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border:2px solid var(--line);font-weight:700;font-size:15px;transition:background .15s,color .15s,border-color .15s}
+.cta a:first-child{background:var(--ink);color:var(--inv)}
+.cta a:hover{background:var(--sig);border-color:var(--sig);color:#fff}
+
+/* ticker */
+.ticker{overflow:hidden;border-bottom:2px solid var(--line);background:var(--sig);color:#fff}
+.ticker div{display:flex;gap:40px;white-space:nowrap;padding:14px 0;font-weight:800;font-size:22px;text-transform:uppercase;animation:t 34s linear infinite;width:max-content}
+@keyframes t{to{transform:translateX(-50%)}}
+
+/* sections */
+section{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:64px 0;border-bottom:2px solid var(--line)}
+section>*{min-width:0}
+.sh{position:relative}
+.sh h2{font-weight:900;font-size:clamp(36px,4.3vw,56px);line-height:.9;letter-spacing:-.04em;text-transform:uppercase;position:sticky;top:84px}
+.sh .mono{margin-top:12px;color:var(--muted);position:sticky;top:calc(84px + 2.2em)}
+.content{grid-column:span 3}
+
+/* about */
+.about p{font-size:clamp(22px,2.6vw,32px);font-weight:500;line-height:1.25;letter-spacing:-.02em}
+.about p+p{margin-top:22px}
+.about p .m{color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;border-top:2px solid var(--line)}
+.fact{padding:20px 20px 0 0}
+.fact+.fact{padding-left:20px;border-left:1px solid var(--soft)}
+.fact b{display:block;font-weight:900;font-size:clamp(44px,5vw,72px);letter-spacing:-.05em;line-height:1}
+.fact b sup{color:var(--sig);font-size:.45em;vertical-align:top}
+.fact span{display:block;margin-top:8px;color:var(--muted)}
+
+/* rows */
+.row{display:grid;grid-template-columns:140px 1fr 1fr 40px;gap:20px;padding:22px 0;border-top:1px solid var(--soft);align-items:baseline;transition:padding .2s}
+.row:first-child{border-top:2px solid var(--line)}
+.row:hover{padding-left:12px}
+.row:hover h3{color:var(--sig)}
+.row h3{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.row .d{color:var(--muted);font-size:15px}
+.row .d b{display:block;color:var(--ink);font-weight:500}
+.row .n{font-weight:900;font-size:22px;color:var(--soft);text-align:right}
+.now{color:var(--sig)}
+
+/* projects */
+.proj{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:2px solid var(--line);border-left:2px solid var(--line)}
+.p{border-right:2px solid var(--line);border-bottom:2px solid var(--line);padding:26px;min-height:250px;display:flex;flex-direction:column;transition:background .15s,color .15s}
+.p:hover{background:var(--ink);color:var(--inv)}
+.p:hover .mono,.p:hover p{color:inherit;opacity:.75}
+.p .top{display:flex;justify-content:space-between}
+.p h3{font-weight:900;font-size:clamp(28px,3.4vw,44px);letter-spacing:-.04em;line-height:.95;text-transform:uppercase;margin-top:auto;padding-top:40px}
+.p p{color:var(--muted);margin-top:12px;max-width:44ch}
+.p.feat{grid-column:span 2;background:var(--sig);color:#fff;min-height:300px}
+.p.feat .mono,.p.feat p{color:#fff;opacity:.85}
+.p.feat h3{font-size:clamp(34px,8.5vw,104px)}
+.p{min-width:0}
+.p.feat:hover{background:var(--ink)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sg{border-top:2px solid var(--line);padding-top:14px}
+.sg .mono{color:var(--muted);margin-bottom:14px;display:block}
+.sg ul{list-style:none}
+.sg li{font-size:20px;font-weight:700;letter-spacing:-.01em;padding:7px 0;border-bottom:1px solid var(--soft);display:flex;justify-content:space-between;align-items:baseline}
+.sg li small{font:400 12px "IBM Plex Mono",monospace;color:var(--muted);text-transform:uppercase}
+
+/* contact */
+.contact{padding:72px 0 0}
+.contact .mono{color:var(--muted)}
+.contact h2{font-weight:900;font-size:clamp(52px,12vw,170px);line-height:.85;letter-spacing:-.06em;text-transform:uppercase;margin-top:16px}
+.contact h2 a{color:var(--sig);display:inline-block;transition:transform .2s}
+.contact h2 a:hover{transform:translateX(12px)}
+.mailline{display:inline-block;margin-top:28px;font-size:clamp(20px,3vw,36px);font-weight:700;letter-spacing:-.02em;border-bottom:3px solid var(--sig)}
+.mailline:hover{color:var(--sig)}
+.links{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-top:2px solid var(--line)}
+.links a{display:flex;justify-content:space-between;padding:18px 16px 18px 0;font-weight:700;font-size:17px;border-right:1px solid var(--soft)}
+.links a+a{padding-left:16px}
+.links a:last-child{border-right:0}
+.links a:hover{color:var(--sig)}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:22px 0 30px;border-top:2px solid var(--line);color:var(--muted)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.ticker div,.avail i{animation:none}html{scroll-behavior:auto}}
+
+@media (max-width:860px){
+  .wrap{padding:0 16px}
+  nav .wrap{grid-template-columns:1fr auto}
+  nav .menu{display:none}
+  .hero{padding-top:32px}
+  .hero-row{grid-template-columns:1fr 1fr}
+  .hero-row .big{grid-column:span 2;order:-1}
+  .cta{grid-column:auto}
+  section{grid-template-columns:1fr;padding:48px 0}
+  .content{grid-column:auto}
+  .sh h2,.sh .mono{position:static}
+  .row{grid-template-columns:1fr auto;gap:4px 12px}
+  .row .d{grid-column:1/-1}
+  .row .mono{grid-column:1/-1;order:-1}
+  .proj{grid-template-columns:1fr}
+  .p.feat{grid-column:auto}
+  .skills,.facts{grid-template-columns:1fr}
+  .fact+.fact{padding-left:0;border-left:0;border-top:1px solid var(--soft)}
+  .fact{padding-bottom:16px}
+  .links{grid-template-columns:1fr 1fr}
+  .links a,.links a+a{padding:16px 12px 16px 0;border-right:0;border-bottom:1px solid var(--soft)}
+}
+@media (max-width:440px){.hero-row{grid-template-columns:1fr}.hero-row .big{grid-column:auto}.photo{max-width:260px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="#top" class="mono">Fabian G. Winkler</a>
+  <div class="menu mono"><a href="#about">Profil</a><a href="#experience">Erfahrung</a><a href="#projects">Projekte</a><a href="#skills">Skills</a><a href="#education">Ausbildung</a></div>
+  <div class="r mono"><button class="tbtn" id="tbtn" aria-label="Farbschema wechseln">Hell/Dunkel</button><a href="#contact">Kontakt ↗</a></div>
+</div></nav>
+
+<div class="wrap" id="top">
+  <header class="hero">
+    <div class="hero-top mono"><span class="avail"><i></i>Offen für neue Herausforderungen</span><span>Köln, DE</span></div>
+    <h1>Fabian<br>Winkler<span class="o">.</span></h1>
+    <div class="hero-row">
+      <div class="photo"><img src="assets/fabian.jpg" alt="Porträt von Fabian G. Winkler" onerror="this.onerror=null;this.src='https://pbs.twimg.com/profile_images/1761203229856010240/adhq_hbu_400x400.jpg'"><span class="cap mono">Ad Manager</span></div>
+      <p class="big">Wirtschaftsinformatiker mit Fokus auf <span class="hl">Data Analytics</span>, digitale Werbung und Web. Derzeit Ad Manager bei MedCon Health Contents.</p>
+      <div class="cta">
+        <a href="#contact">Kontakt aufnehmen <span>→</span></a>
+        <a href="assets/Lebenslauf_Fabian_Winkler.pdf" target="_blank" rel="noopener">Lebenslauf PDF <span>↓</span></a>
+        <a href="https://www.linkedin.com/in/fabian-g-winkler-9857aa1b7/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="ticker" aria-hidden="true"><div>
+  <span>Data Analytics</span><span>✦</span><span>Python</span><span>✦</span><span>SQL</span><span>✦</span><span>Ad Management</span><span>✦</span><span>HTML &amp; CSS</span><span>✦</span><span>Java</span><span>✦</span><span>Kotlin</span><span>✦</span><span>Streetwear-Gründer</span><span>✦</span>
+  <span>Data Analytics</span><span>✦</span><span>Python</span><span>✦</span><span>SQL</span><span>✦</span><span>Ad Management</span><span>✦</span><span>HTML &amp; CSS</span><span>✦</span><span>Java</span><span>✦</span><span>Kotlin</span><span>✦</span><span>Streetwear-Gründer</span><span>✦</span>
+</div></div>
+
+<main class="wrap">
+  <section id="about">
+    <div class="sh"><h2>Profil</h2><div class="mono">(01) Über mich</div></div>
+    <div class="content about rv">
+      <p>Ich bin Fabian, dualer Student der Wirtschaftsinformatik an der IU Internationalen Hochschule in Köln, <span class="m">mit Schwerpunkt Data Analytics.</span></p>
+      <p>Bei MedCon Health Contents, Teil der Biermann Medizin Gruppe, verantworte ich als Ad Manager Newsletter und Website. <span class="m">2023 habe ich außerdem das Streetwear-Label DayZeroClo mitgegründet.</span></p>
+      <div class="facts">
+        <div class="fact"><b>2023<sup>●</sup></b><span>Ad Manager bei MedCon</span></div>
+        <div class="fact"><b>8+</b><span>Programmiersprachen</span></div>
+        <div class="fact"><b>2027</b><span>B.Sc. Wirtschaftsinformatik</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="sh"><h2>Erfah&shy;rung</h2><div class="mono">(02) Stationen</div></div>
+    <div class="content">
+      <div class="row rv"><span class="mono now">2023 — heute</span><h3>Ad Manager · Dualer Student</h3><p class="d"><b>MedCon Health Contents GmbH</b>Konfiguration und Pflege von Newsletter und Website, Betreuung von Werbekampagnen.</p><span class="n">01</span></div>
+      <div class="row rv"><span class="mono now">2023 — heute</span><h3>Mitgründer</h3><p class="d"><b>DayZeroClo GbR</b>Aufbau eines eigenen Streetwear-Labels: Marke, Produkt, Vertrieb.</p><span class="n">02</span></div>
+      <div class="row rv"><span class="mono">2021</span><h3>Werkstudent Portfolio&shy;management</h3><p class="d"><b>abc Finance GmbH</b>Rechnungsbearbeitung und Aktivitätsdokumentation.</p><span class="n">03</span></div>
+      <div class="row rv"><span class="mono">2019</span><h3>Praktikant IT-Services</h3><p class="d"><b>Alfred Talke Transport Services</b>IT-Support und Kundenservice.</p><span class="n">04</span></div>
+      <div class="row rv"><span class="mono">2018</span><h3>Praktikant IT-Services</h3><p class="d"><b>Stadt Köln</b>IT-Support und Kundenservice in der Verwaltung.</p><span class="n">05</span></div>
+      <div class="row rv"><span class="mono">2016</span><h3>Praktikant Software&shy;entwicklung</h3><p class="d"><b>ableX GmbH</b>Erste Projekte in Java.</p><span class="n">06</span></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="sh"><h2>Pro&shy;jekte</h2><div class="mono">(03) Auswahl</div></div>
+    <div class="content proj">
+      <article class="p feat rv"><div class="top mono"><span>Gründung · 2023</span><span>↗</span></div><h3>DayZeroClo</h3><p>Eigenes Streetwear-Label. Von Markenidentität und Design bis zum Online-Vertrieb: moderne, schicke Kleidung für alle.</p></article>
+      <article class="p rv"><div class="top mono"><span>MedCon · HTML / CSS</span><span>01</span></div><h3>Newsletter &amp; Web</h3><p>Konfiguration und Pflege der Newsletter- und Website-Templates für ein medizinisches Fachpublikum.</p></article>
+      <article class="p rv"><div class="top mono"><span>Studium · Python / SQL</span><span>02</span></div><h3>Data Analytics</h3><p>Datenaufbereitung, Analyse und Visualisierung im Rahmen des Studienschwerpunkts.</p></article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sh"><h2>Skills</h2><div class="mono">(04) Werkzeuge</div></div>
+    <div class="content skills">
+      <div class="sg rv"><span class="mono">Code</span><ul><li>Python</li><li>SQL / MySQL</li><li>Java</li><li>Kotlin</li><li>C# · C · C++</li><li>HTML &amp; CSS</li></ul></div>
+      <div class="sg rv"><span class="mono">Tools</span><ul><li>Git &amp; GitHub</li><li>Apache Spark</li><li>VS Code</li><li>IntelliJ IDEA</li><li>MS Office</li><li>DaVinci Resolve</li></ul></div>
+      <div class="sg rv"><span class="mono">Sprachen</span><ul><li>Deutsch <small>Muttersprache</small></li><li>Englisch <small>Fließend</small></li><li>Russisch <small>Grundlagen</small></li></ul></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="sh"><h2>Aus&shy;bildung</h2><div class="mono">(05) Bildungsweg</div></div>
+    <div class="content">
+      <div class="row rv"><span class="mono now">2023 — 2027</span><h3>B.Sc. Wirtschafts&shy;informatik (dual)</h3><p class="d"><b>IU Internationale Hochschule, Köln</b>Schwerpunkt Data Analytics</p><span class="n">01</span></div>
+      <div class="row rv"><span class="mono">2020 — 2023</span><h3>Wirtschafts&shy;informatik</h3><p class="d"><b>TH Köln, Campus Gummersbach</b>Studium ohne Abschluss</p><span class="n">02</span></div>
+      <div class="row rv"><span class="mono">2020</span><h3>Fachhochschulreife</h3><p class="d"><b>Berufskolleg Bergisch Gladbach</b></p><span class="n">03</span></div>
+      <div class="row rv"><span class="mono">2020</span><h3>Informations&shy;technischer Assistent</h3><p class="d"><b>Berufskolleg Bergisch Gladbach</b>Staatlich geprüfter ITA</p><span class="n">04</span></div>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <div class="mono">(06) Kontakt</div>
+    <h2>Lass uns<br>reden <a href="mailto:mail@fabiangwinkler.com">→</a></h2>
+    <a class="mailline" href="mailto:mail@fabiangwinkler.com">mail@fabiangwinkler.com</a>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/fabian-g-winkler-9857aa1b7/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+      <a href="https://www.xing.com/profile/FabianG_Winkler" target="_blank" rel="noopener">XING <span>↗</span></a>
+      <a href="https://github.com/fgwinkler" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+      <a href="https://www.researchgate.net/profile/Fabian-Georg-Winkler" target="_blank" rel="noopener">ResearchGate <span>↗</span></a>
+    </div>
+    <footer class="mono"><span>© <span id="yr">2026</span> Fabian G. Winkler</span><a href="impressum.html">Impressum</a></footer>
+  </div>
+</main>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  try{var t=localStorage.getItem('theme');if(t)root.setAttribute('data-theme',t);}catch(e){}
+  document.getElementById('tbtn').addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    var n=cur==='dark'?'light':'dark';root.setAttribute('data-theme',n);
+    try{localStorage.setItem('theme',n);}catch(e){}
+  });
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.1});
+    els.forEach(function(el){io.observe(el)});
+  }else els.forEach(function(el){el.classList.add('in')});
+})();
+</script>
+</body>
+</html>
