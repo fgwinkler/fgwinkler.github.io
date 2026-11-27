@@ -10,8 +10,7 @@ Persönliches Portfolio von Fabian G. Winkler. Reines HTML/CSS, gehostet über G
 | `impressum.html` | Impressum (Adresse noch eintragen) |
 | `CNAME` | Verknüpft die Seite mit `fabiangwinkler.com` |
 | `.nojekyll` | Sagt GitHub, dass kein Jekyll gebraucht wird |
-| `assets/fabian.jpg` | Profilfoto (noch hinzufügen, quadratisch, mind. 800×800 px) |
-| `assets/Lebenslauf_Fabian_Winkler.pdf` | Lebenslauf zum Download (noch hinzufügen) |
+| `assets/fabian.webp` | Profilfoto (quadratisch, 800×800 px) |
 
 ## Veröffentlichen
 
