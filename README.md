@@ -1,28 +1,12 @@
 # fabiangwinkler.com
 
-Persönliches Portfolio von Fabian G. Winkler. Reines HTML/CSS, gehostet über GitHub Pages.
-
-## Dateien
+Persönliches Portfolio von Fabian G. Winkler. Statisches HTML/CSS/JS ohne Build-Schritt, gehostet über GitHub Pages.
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | Die komplette Seite |
-| `impressum.html` | Impressum (Adresse noch eintragen) |
-| `CNAME` | Verknüpft die Seite mit `fabiangwinkler.com` |
-| `.nojekyll` | Sagt GitHub, dass kein Jekyll gebraucht wird |
-| `assets/fabian.webp` | Profilfoto (quadratisch, 800×800 px) |
-
-## Veröffentlichen
-
-1. Auf GitHub ein neues **öffentliches** Repository mit dem Namen `fgwinkler.github.io` anlegen.
-2. Alle Dateien aus diesem Ordner hochladen („Add file“ → „Upload files“), inklusive `CNAME` und `.nojekyll`.
-3. Repository → **Settings** → **Pages** → Source: „Deploy from a branch“, Branch `main`, Ordner `/ (root)`.
-4. Unter **Custom domain** `fabiangwinkler.com` eintragen und speichern.
-5. Sobald der DNS-Check grün ist: **Enforce HTTPS** aktivieren.
-
-## DNS bei IONOS
-
-- A-Einträge `@`: 185.199.108.153 / .109.153 / .110.153 / .111.153 (bereits gesetzt)
-- CNAME `www` → `fgwinkler.github.io`
-- TXT `_github-pages-challenge-fgwinkler` → Code aus GitHub (Domain-Verifizierung, dauerhaft stehen lassen)
-- MX-Einträge für E-Mail **nicht anfassen**
+| `index.html`, `en/index.html` | Die Seite auf Deutsch und Englisch (Inhalte immer in beiden ändern) |
+| `site.css` | Farben, Schrift und Anpassungen dieser Seite |
+| `impressum.html`, `credits.html` | Impressum und Bildnachweise |
+| `assets/` | Layout, Bewegung, Bilder und Produktlogos |
+| `share.jpg` | Vorschaubild beim Teilen des Links |
+| `CNAME`, `.nojekyll` | Domain und GitHub-Pages-Einstellung, nicht löschen |
