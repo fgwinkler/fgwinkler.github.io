@@ -1,54 +1,46 @@
-@font-face { font-family: "Source Serif 4"; font-weight: 400 700; font-display: swap; src: url(assets/fonts/source-serif-4.woff2) format("woff2"); }
-@font-face { font-family: "Libre Franklin"; font-weight: 400 600; font-display: swap; src: url(assets/fonts/libre-franklin.woff2) format("woff2"); }
-/* palette blush-aubergine, Schrift source-serif: Block aus start.mjs */
+@font-face { font-family: "Rethink Sans"; font-weight: 400 700; font-display: swap; src: url(assets/fonts/rethink-sans.woff2) format("woff2"); }
+/* palette plaster-rose, Schrift rethink: Block aus start.mjs */
 :root {
-  --p-bg: #edccbe; --p-surface: #e8c2b2; --p-ink: #351a2b; --p-muted: #6c4857;
-  --p-accent: #351a2b; --p-accent-ink: #edccbe; --p-action: #351a2b; --p-action-ink: #edccbe;
-  --p-inv-bg: #351a2b; --p-inv-surface: #402534; --p-inv-ink: #edccbe; --p-inv-muted: #b2938f;
-  --p-inv-accent: #edccbe; --p-inv-accent-ink: #351a2b; --p-inv-action: #edccbe; --p-inv-action-ink: #351a2b;
-  --font-display: "Source Serif 4", Georgia, serif;
-  --font-text: "Libre Franklin", system-ui, sans-serif;
+  --p-bg: #f6f0eb; --p-surface: #ebe0d9; --p-ink: #2c2325; --p-muted: #6a5d5e;
+  --p-accent: #9a3c4c; --p-accent-ink: #ffffff; --p-action: #9a3c4c; --p-action-ink: #ffffff;
+  --p-inv-bg: #2c2325; --p-inv-surface: #382f31; --p-inv-ink: #f6f0eb; --p-inv-muted: #a39b99;
+  --p-inv-accent: #f6f0eb; --p-inv-accent-ink: #2c2325; --p-inv-action: #f6f0eb; --p-inv-action-ink: #2c2325;
+  --font-display: "Rethink Sans", system-ui, sans-serif;
+  --font-text: "Rethink Sans", system-ui, sans-serif;
   --display-weight: 400;
-  --display-tracking: -0.02em;
-  --display-tracking-xl: -0.026em;
+  --display-tracking: -0.025em;
+  --display-tracking-xl: -0.035em;
 }
 .rows > li > p { grid-column: 1 / -1; }
 .rows__name { hyphens: auto; overflow-wrap: break-word; min-width: 0; }
 .statement .mo-wh__text { margin-top: var(--s-5); }
-.steckbrief { margin-top: var(--s-8); }
-.steckbrief dd { margin: var(--s-2) 0 0; font-size: var(--t-card); line-height: 1.4; }
-.arbeit h3 { font-size: var(--t-h3); line-height: 1.25; text-wrap: pretty; }
+.arbeit h3 { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--t-h3); line-height: 1.25; letter-spacing: var(--display-tracking); text-wrap: pretty; }
 .netz { position: relative; overflow: hidden; background: var(--ink); border-radius: var(--r-lg); margin-top: var(--s-7); min-height: 220px; }
 .graf { position: absolute; inset: 0; width: 100%; height: 100%; stroke: var(--bg); fill: var(--ink); stroke-width: 1.5; }
 .graf__rest { opacity: .45; }
 .graf__ring { stroke-width: 3.5; }
-.graf__ring circle, .graf marker { fill: var(--bg); }
+.graf__ring { stroke: var(--accent); }
+.graf__ring circle, .graf marker { fill: var(--accent); }
 .graf marker { stroke: none; }
-.werkzeug { grid-template-columns: repeat(4, minmax(0, 1fr)); list-style: none; padding: 0; margin: 0; flex: 1 0 auto; grid-auto-rows: 1fr; }
 .frame > picture { display: contents; }
 .frame > picture > .frame__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-@media (min-width: 1024px) and (max-width: 1279px) {
-  .hero.hero--split h1 { font-size: 48px; }
-  .nav--split .nav__logo { font-size: 20px; }
-  .nav--split .nav__link { padding-inline: var(--s-2); }
-}
 @media (min-width: 640px) and (max-width: 1023px) {
-  .werkzeug .ic-cell { padding: var(--s-6) var(--s-5); }
   .section .frame { min-height: 140px; }
   .footer .footer__col { grid-column: auto / span 4; }
 }
 @media (max-width: 639px) {
-  #bachelorarbeit, #stationen, #skills, #studium, footer.closing { --hm: 2; }
+  #praxis, #bachelorarbeit, #studium, footer.closing { --hm: 2; }
   main > .section > .wrap > .grid.fill { flex: 1 0 auto; }
   .netz { margin-top: var(--s-6); }
   main > .section > .wrap > .netz { flex: 1 0 460px; container-type: size; }
   #studium .frame { flex: 1 0 600px; height: auto; }
   /* hochkant: das breite Netz um 90 Grad gedreht */
   .graf { inset: 50% auto auto 50%; width: 100cqh; height: 100cqw; max-width: none; transform: translate(-50%, -50%) rotate(90deg); }
-  .werkzeug { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .steckbrief > div { grid-column: auto / span 6; }
   .closing__cta p .link { display: block; }
 }
+.rows { margin: 0; padding: 0; }
+/* Handy: Fotos in Splits als festes Bild statt gestreckt */
+@media (max-width: 639px) { #praxis .frame--photo { flex: none; height: 720px; min-height: 0; } #praxis .frame__img { object-position: 50% 18% !important; } }
 /* flache Laptops (z. B. 1366 x 768): Abschnitte wachsen mit ihrem Inhalt statt ueberzulaufen */
 @media (min-width: 1280px) and (max-height: 860px) {
   main > .section, footer.closing { height: auto; min-height: 100svh; }
@@ -60,3 +52,11 @@
 .text p { max-width: 62ch; margin: 0 0 var(--s-4); }
 .text img { display: block; width: 240px; height: 160px; object-fit: cover; border-radius: var(--r-md); margin: var(--s-6) 0 var(--s-3); }
 .satz { text-decoration: underline; text-underline-offset: 3px; }
+#praxis h2 { margin-bottom: var(--s-6); }
+/* das letzte Wort der Ueberschrift: dieselbe Unterstreichung wie das Wechselwort des Bausteins, ohne Wechsel */
+.strich { background: linear-gradient(var(--accent), var(--accent)) 0 92% / 100% max(3px, .05em) no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+/* Handy: die Seitenspalte im Footer doppelt das Menue und entfaellt, damit Abschluss und Footer zwei Bildschirme bleiben */
+@media (max-width: 639px) {
+  .closing__links .grid > .footer__col:nth-child(2) { display: none; }
+  .closing__cta > .close__media { flex: none; height: 260px; }
+}

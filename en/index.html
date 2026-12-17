@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-type="service" data-radius="soft" data-buttons="tonal" data-motion>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -12,20 +12,18 @@
 <meta property="og:image" content="https://fabiangwinkler.com/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#edccbe">
+<meta name="theme-color" content="#f6f0eb">
 <link rel="canonical" href="https://fabiangwinkler.com/en/">
 <link rel="alternate" hreflang="de" href="https://fabiangwinkler.com/">
 <link rel="alternate" hreflang="en" href="https://fabiangwinkler.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://fabiangwinkler.com/">
 <meta name="site-kind" content="other">
 <meta name="page-type" content="service">
-<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/system.css">
 <link rel="stylesheet" href="../assets/ui/cards.css">
 <link rel="stylesheet" href="../assets/motion/motion.css">
 <link rel="stylesheet" href="../assets/layout/layout.css">
-<link rel="stylesheet" href="../assets/icons/icon.css">
 <link rel="stylesheet" href="../assets/moments/word-highlight/moment.css">
 <link rel="stylesheet" href="../site.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
@@ -36,16 +34,15 @@
 </head>
 <body>
 <!-- type: service (other)
-     deal: hero split, nav-split ohne Panel, close-type, footer-dark, rhythm space, buttons tonal, mark arc
-     palette blush-aubergine, type source-serif, moment word-highlight in #kurzprofil -->
-<header class="nav nav--split">
+     deal: hero word, palette plaster-rose, type rethink, nav-centre, footer-dark, close-photo, rhythm surface-pairs, buttons block, mark ring
+     moment: word-highlight in #kurzprofil -->
+<header class="nav nav--centre">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Fabian G. Winkler</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Fabian G. Winkler</a>
     <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#praxis">Profile</a></div>
       <div class="nav__item"><a class="nav__link" href="#bachelorarbeit">Thesis</a></div>
-      <div class="nav__item"><a class="nav__link" href="#stationen">Work</a></div>
-      <div class="nav__item"><a class="nav__link" href="#skills">Skills</a></div>
       <div class="nav__item"><a class="nav__link" href="#studium">Education</a></div>
     </nav>
     <div class="nav__actions">
@@ -59,94 +56,40 @@
 </header>
 
 <main id="top">
-  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text grid hero__grid">
-      <div class="hero__text span-5">
-        <p class="hero__kicker">Available from April 2027: on site, hybrid or remote</p>
-        <h1 id="hero-h">Fabian Winkler: fraud and risk analytics</h1>
-        <p class="hero__lead">Dual-study student of business informatics. My bachelor thesis looks at fraud detection with graph neural networks.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="mailto:mail@fabiangwinkler.com">Contact me</a><a class="btn btn--secondary" href="../Lebenslauf_Fabian_Winkler.pdf" type="application/pdf" hreflang="de">See my CV (German)</a></div>
-      </div>
-      <div class="hero__media span-6 start-7">
-        <img src="../assets/img/portraet.webp" srcset="../assets/img/portraet-520.webp 520w, ../assets/img/portraet.webp 800w" sizes="(max-width: 639px) 88vw, (max-width: 1023px) 92vw, 44vw" alt="Portrait of Fabian Winkler in a navy blazer" width="800" height="1000" style="--ly-pos: 50% 30%; --ly-pos-phone: 50% 10%" fetchpriority="high" data-source="client" data-subject="Fabian Winkler">
+  <section class="hero hero--word" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <h1 id="hero-h" data-ly-letters="wght" aria-label="Data analysis against fraud.">Data analysis against <span class="strich">fraud.</span></h1>
+      <div class="grid hero__foot">
+        <div class="span-6"><p class="hero__lead">Fabian Winkler, dual-study student of business informatics near Cologne. My bachelor thesis looks at fraud detection with graph neural networks.</p><div class="btn-row"><a class="btn btn--primary" href="mailto:mail@fabiangwinkler.com">Contact me</a><a class="btn btn--secondary" href="../CV_Fabian_Winkler.pdf" type="application/pdf">See my CV</a></div></div>
+        <dl class="hero__facts hero__facts--col span-5 start-8"><div><dt>Available</dt><dd>from April 2027</dd></div><div><dt>Thesis</dt><dd>Graph neural networks</dd></div><div><dt>Experience</dt><dd>3+ years</dd></div><div><dt>Location</dt><dd>Cologne, Bonn, Düsseldorf</dd></div></dl>
       </div>
     </div></div>
   </section>
 
   <section class="section statement" id="kurzprofil" data-moment="word-highlight" aria-label="In short">
-    <div class="wrap">
-      <p class="t-label">In short</p>
-      <p class="mo-wh__text">I am looking for a first role in fraud analytics, risk &amp; compliance analytics or data science. I bring more than three years of work at Biermann Medizin and experience as a <strong>self-employed CEO</strong>.</p>
-      <dl class="grid steckbrief">
-        <div class="span-3"><dt class="t-label muted">Available</dt><dd>from April 2027</dd></div>
-        <div class="span-3"><dt class="t-label muted">Location</dt><dd>Cologne, Bonn and Düsseldorf area</dd></div>
-        <div class="span-3"><dt class="t-label muted">Languages</dt><dd>German (native), English (fluent)</dd></div>
-        <div class="span-3"><dt class="t-label muted">Driving licence</dt><dd>Class B</dd></div>
-      </dl>
-    </div>
+    <div class="wrap"><p class="t-label">In short</p><p class="mo-wh__text">I am looking for a first role in fraud analytics, risk &amp; compliance analytics or data science. I bring more than three years of work at Biermann Medizin and experience as a <strong>self-employed CEO</strong>.</p></div>
   </section>
 
-  <section class="section" id="bachelorarbeit" aria-labelledby="bachelorarbeit-h">
+  <section class="section ground-surface" id="praxis" aria-labelledby="praxis-h">
+    <div class="wrap"><div class="grid grid--top fill">
+      <div class="span-7 stack-5"><h2 id="praxis-h">Work at Biermann Medizin since 2023</h2><ul class="rows"><li><span class="rows__name">Ad manager (dual study program)</span><span class="rows__value">since April 2023</span><p>Biermann Medizin, Cologne-Godorf. Sets up and maintains newsletters and the website in HTML and CSS.</p></li><li><span class="rows__name">CEO (self-employed)</span><span class="rows__value">Sept 2023 to March 2025</span><p>DayZero Clothing GbR, a streetwear store.</p></li><li><span class="rows__name">Working student, portfolio management</span><span class="rows__value">March to April 2021</span><p>abcfinance GmbH, Cologne</p></li><li><span class="rows__name">IT services internship</span><span class="rows__value">March to April 2019</span><p>Alfred Talke Transport Services, Hürth</p></li><li><span class="rows__name">IT services internship</span><span class="rows__value">Oct to Nov 2018</span><p>City of Cologne</p></li></ul></div>
+      <div class="frame frame--photo frame--fill span-5 start-8"><img class="frame__img" src="../assets/img/portraet.webp" srcset="../assets/img/portraet-520.webp 520w, ../assets/img/portraet.webp 800w" sizes="(max-width: 639px) 200vw, (max-width: 1023px) 92vw, 44vw" alt="Portrait of Fabian Winkler in a navy blazer" width="800" height="1000" loading="lazy" style="object-position: 50% 25%" data-source="client" data-subject="Fabian Winkler"></div>
+    </div></div>
+  </section>
+
+  <section class="section" id="bachelorarbeit" aria-labelledby="ba-h">
     <div class="wrap">
-      <div class="section-head"><h2 id="bachelorarbeit-h">Bachelor thesis on fraud analytics</h2></div>
-      <div class="grid arbeit">
-        <h3 class="span-5">Detecting complex fraud patterns in transaction data with graph-based machine learning: a structured literature review of graph neural networks in finance</h3>
-        <div class="span-6 start-7 stack-4"><p>In a graph, accounts are nodes and transfers are edges. That shows patterns no single transaction gives away, such as money moving in a circle.</p><p class="muted">IU International University, degree expected in March 2027</p></div>
-      </div>
+      <div class="section-head"><h2 id="ba-h">Bachelor thesis on fraud detection</h2></div>
+      <div class="grid arbeit"><h3 class="span-7">Detecting complex fraud patterns in transaction data with graph-based machine learning: a structured literature review of graph neural networks in finance</h3><div class="span-5 start-8 stack-4"><p>In a graph, accounts are nodes and transfers are edges. That shows patterns no single transaction gives away, such as money moving in a circle.</p><p class="muted">IU International University, degree expected in March 2027</p></div></div>
       <div class="netz fill"><svg class="graf" viewBox="0 0 1280 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Diagram: a network of accounts and transfers with five accounts highlighted, money moving between them in a circle"><defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0 10 5 0 10z"/></marker></defs><g class="graf__rest"><line x1="60" y1="120" x2="150" y2="290"/><line x1="60" y1="120" x2="190" y2="70"/><line x1="150" y1="290" x2="290" y2="200"/><line x1="190" y1="70" x2="290" y2="200"/><line x1="190" y1="70" x2="390" y2="90"/><line x1="290" y1="200" x2="330" y2="340"/><line x1="290" y1="200" x2="440" y2="262"/><line x1="150" y1="290" x2="330" y2="340"/><line x1="390" y1="90" x2="440" y2="262"/><line x1="890" y1="80" x2="960" y2="190"/><line x1="850" y1="270" x2="960" y2="190"/><line x1="850" y1="270" x2="1000" y2="340"/><line x1="960" y1="190" x2="1080" y2="90"/><line x1="960" y1="190" x2="1130" y2="250"/><line x1="1000" y1="340" x2="1130" y2="250"/><line x1="1080" y1="90" x2="1220" y2="150"/><line x1="1130" y1="250" x2="1220" y2="150"/><line x1="890" y1="80" x2="1080" y2="90"/><line x1="390" y1="90" x2="508" y2="158"/><line x1="440" y1="262" x2="508" y2="158"/><line x1="440" y1="262" x2="558" y2="318"/><line x1="330" y1="340" x2="558" y2="318"/><line x1="890" y1="80" x2="772" y2="158"/><line x1="850" y1="270" x2="772" y2="158"/><line x1="850" y1="270" x2="722" y2="318"/><line x1="640" y1="200" x2="640" y2="62"/><line x1="640" y1="200" x2="558" y2="318"/><line x1="390" y1="90" x2="640" y2="62"/><line x1="890" y1="80" x2="640" y2="62"/><circle cx="60" cy="120" r="8"/><circle cx="150" cy="290" r="8"/><circle cx="190" cy="70" r="8"/><circle cx="290" cy="200" r="8"/><circle cx="330" cy="340" r="8"/><circle cx="390" cy="90" r="8"/><circle cx="440" cy="262" r="8"/><circle cx="890" cy="80" r="8"/><circle cx="850" cy="270" r="8"/><circle cx="960" cy="190" r="8"/><circle cx="1000" cy="340" r="8"/><circle cx="1080" cy="90" r="8"/><circle cx="1130" cy="250" r="8"/><circle cx="1220" cy="150" r="8"/><circle cx="640" cy="200" r="8"/></g><g class="graf__ring"><line x1="640" y1="62" x2="754.2" y2="145.1" marker-end="url(#pf)"/><line x1="772" y1="158" x2="728.6" y2="297" marker-end="url(#pf)"/><line x1="722" y1="318" x2="580" y2="318" marker-end="url(#pf)"/><line x1="558" y1="318" x2="514.6" y2="179" marker-end="url(#pf)"/><line x1="508" y1="158" x2="622.2" y2="74.9" marker-end="url(#pf)"/><circle cx="640" cy="62" r="17"/><circle cx="772" cy="158" r="17"/><circle cx="722" cy="318" r="17"/><circle cx="558" cy="318" r="17"/><circle cx="508" cy="158" r="17"/></g></svg></div>
     </div>
   </section>
 
-  <section class="section" id="stationen" aria-labelledby="stationen-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="stationen-h">Work around Cologne</h2></div>
+  <section class="section ground-surface" id="studium" aria-labelledby="studium-h">
+    <div class="wrap"><div class="section-head"><h2 id="studium-h">Education from 2017 to 2027</h2></div>
       <div class="grid grid--top fill">
-        <ul class="rows span-5">
-          <li><span class="rows__name">Ad manager (dual study program)</span><span class="rows__value">since April 2023</span><p>Biermann Medizin, Cologne-Godorf. Sets up and maintains newsletters and the website in HTML and CSS.</p></li>
-          <li><span class="rows__name">CEO (self-employed)</span><span class="rows__value">Sept 2023 to March 2025</span><p>DayZero Clothing GbR, a streetwear store.</p></li>
-          <li><span class="rows__name">Working student, portfolio management</span><span class="rows__value">March to April 2021</span><p>abcfinance GmbH, Cologne</p></li>
-          <li><span class="rows__name">IT services internship</span><span class="rows__value">March to April 2019</span><p>Alfred Talke Transport Services, Hürth</p></li>
-          <li><span class="rows__name">IT services internship</span><span class="rows__value">Oct to Nov 2018</span><p>City of Cologne</p></li>
-        </ul>
-        <div class="frame frame--photo frame--fill span-6 start-7"><img class="frame__img" src="../assets/img/koeln-rheinpark.webp" srcset="../assets/img/koeln-rheinpark-720.webp 720w, ../assets/img/koeln-rheinpark.webp 1200w" sizes="(max-width: 639px) 220vw, (max-width: 1023px) 92vw, 44vw" alt="View across the Rheinpark to Cologne Cathedral" width="1200" height="1224" loading="lazy" style="object-position: 50% 0" data-source="stand-in" data-subject="Köln"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="skills" aria-labelledby="skills-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="skills-h">16 languages and tools</h2></div>
-      <ul class="ic-grid ic-grid--mosaic werkzeug">
-        <li class="ic-cell"><img class="ic ic-36 " data-icon="python" src="../assets/icons/python.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">Python</span></li>
-        <li class="ic-cell"><svg class="ic ic-svg ic-36" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg><span class="ic-cell__name">SQL</span></li>
-        <li class="ic-cell"><img class="ic ic-36 " data-icon="xlsx" src="../assets/icons/xlsx.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">Excel</span></li>
-        <li class="ic-cell"><img class="ic ic-36 ic-tall" data-icon="java" src="../assets/icons/java.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">Java</span></li>
-        <li class="ic-cell"><img class="ic ic-36 " data-icon="c-sharp" src="../assets/icons/c-sharp.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">C#</span></li>
-        <li class="ic-cell"><img class="ic ic-36 " data-icon="c" src="../assets/icons/c.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">C</span></li>
-        <li class="ic-cell"><img class="ic ic-36 " data-icon="c-plusplus" src="../assets/icons/c-plusplus.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">C++</span></li>
-        <li class="ic-cell"><img class="ic ic-36 " data-icon="html" src="../assets/icons/html.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">HTML</span></li>
-        <li class="ic-cell"><img class="ic ic-36 " data-icon="css" src="../assets/icons/css.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">CSS</span></li>
-        <li class="ic-cell"><img class="ic ic-36 " data-icon="vscode" src="../assets/icons/vscode.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">VS Code</span></li>
-        <li class="ic-cell"><img class="ic ic-36 " data-icon="intellij-idea" src="../assets/icons/intellij-idea.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">IntelliJ IDEA</span></li>
-        <li class="ic-cell"><img class="ic ic-36 ic-ink" data-icon="github-copilot" src="../assets/icons/github-copilot.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">GitHub Copilot</span></li>
-        <li class="ic-cell"><img class="ic ic-36 " data-icon="linux-tux" src="../assets/icons/linux-tux.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">Linux</span></li>
-        <li class="ic-cell"><svg class="ic ic-svg ic-36" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="6" height="6" x="16" y="16" rx="1"/><rect width="6" height="6" x="2" y="16" rx="1"/><rect width="6" height="6" x="9" y="2" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3m-7-4V8"/></svg><span class="ic-cell__name">TCP/IP</span></li>
-        <li class="ic-cell"><img class="ic ic-36 " data-icon="docx" src="../assets/icons/docx.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">Word</span></li>
-        <li class="ic-cell"><img class="ic ic-36 " data-icon="pptx" src="../assets/icons/pptx.svg" alt="" width="40" height="40" loading="lazy"><span class="ic-cell__name">PowerPoint</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section" id="studium" aria-labelledby="studium-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="studium-h">Education from 2017 to 2027</h2></div>
-      <div class="grid grid--top fill">
-        <ul class="rows span-5">
-          <li><span class="rows__name">B.Sc. Business Informatics (dual)</span><span class="rows__value">Oct 2023 to March 2027</span><p>IU International University. Degree expected in March 2027, student representative.</p></li>
-          <li><span class="rows__name">Business Informatics (B.Sc. program)</span><span class="rows__value">2020 to 2023</span><p>TH Köln, Gummersbach campus</p></li>
-          <li><span class="rows__name">State-certified IT assistant</span><span class="rows__value">Aug 2017 to April 2020</span><p>Berufskolleg Bergisch Gladbach, with university of applied sciences entrance</p></li>
-        </ul>
-        <div class="frame frame--photo frame--fill span-6 start-7"><picture><source media="(max-width: 639px)" srcset="../assets/img/schloss-bensberg-hoch.webp" width="717" height="1707"><img class="frame__img" src="../assets/img/schloss-bensberg.webp" srcset="../assets/img/schloss-bensberg-720.webp 720w, ../assets/img/schloss-bensberg.webp 1152w" sizes="(max-width: 1023px) 92vw, 44vw" alt="Entrance to Bensberg Palace in Bergisch Gladbach" width="1152" height="853" loading="lazy" data-source="stand-in" data-subject="Bergisch Gladbach"></picture></div>
+        <div class="span-7 stack-5"><ul class="rows"><li><span class="rows__name">B.Sc. Business Informatics (dual)</span><span class="rows__value">Oct 2023 to March 2027</span><p>IU International University. Degree expected in March 2027, student representative.</p></li><li><span class="rows__name">Business Informatics (B.Sc. program)</span><span class="rows__value">2020 to 2023</span><p>TH Köln, Gummersbach campus</p></li><li><span class="rows__name">State-certified IT assistant</span><span class="rows__value">Aug 2017 to April 2020</span><p>Berufskolleg Bergisch Gladbach, with university of applied sciences entrance qualification</p></li></ul><p class="t-label muted">Languages and tools</p><p>Python · SQL · Excel · Java · C# · C · C++ · HTML/CSS · VS Code · IntelliJ IDEA · GitHub Copilot · Linux · TCP/IP · MS Office</p><p class="muted">German native, English fluent</p></div>
+        <div class="frame frame--photo frame--fill span-5 start-8"><picture><source media="(max-width: 639px)" srcset="../assets/img/schloss-bensberg-hoch.webp" width="717" height="1707"><img class="frame__img" src="../assets/img/schloss-bensberg.webp" srcset="../assets/img/schloss-bensberg-720.webp 720w, ../assets/img/schloss-bensberg.webp 1152w" sizes="(max-width: 1023px) 92vw, 44vw" alt="Entrance to Bensberg Palace in Bergisch Gladbach" width="1152" height="853" loading="lazy" data-source="stand-in" data-subject="Bergisch Gladbach"></picture></div>
       </div>
     </div>
   </section>
@@ -154,19 +97,19 @@
 
 <footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
   <div class="wrap">
-    <div class="closing__cta close--type">
-      <div class="section-head"><h2 id="close-h">Contact for job offers</h2><p>By email to <a class="link" href="mailto:mail@fabiangwinkler.com">mail@fabiangwinkler.com</a></p></div>
-      <a class="btn btn--primary btn--xl" href="mailto:mail@fabiangwinkler.com">Contact me<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    <div class="closing__cta close--photo">
+      <div class="section-head--split"><div><h2 id="close-h">Contact for job offers</h2><p class="t-lead">Starting in April 2027 around Cologne, Bonn and Düsseldorf.</p></div><a class="btn btn--primary" href="mailto:mail@fabiangwinkler.com">Contact me<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+      <div class="close__media"><img style="--pos: 50% 14%" src="../assets/img/koeln-rheinpark.webp" srcset="../assets/img/koeln-rheinpark-720.webp 720w, ../assets/img/koeln-rheinpark.webp 1200w" sizes="(max-width: 1023px) 92vw, 1280px" alt="View across the Rheinpark to Cologne Cathedral" width="1200" height="1224" loading="lazy" data-source="stand-in" data-subject="Köln"></div>
     </div>
     <div class="closing__links">
       <div class="grid">
-        <div class="span-6 stack-4"><a class="footer__mark" href="#top">Fabian G. Winkler</a><p class="footer__lede">Fraud and risk analytics, data science</p></div>
-        <div class="span-2 footer__col"><h3>Page</h3><ul><li><a href="#bachelorarbeit">Thesis</a></li><li><a href="#stationen">Work</a></li><li><a href="#skills">Skills</a></li><li><a href="#studium">Education</a></li></ul></div>
+        <div class="span-6 stack-4"><a class="footer__mark" href="#top">Fabian G. Winkler</a><p class="footer__lede">Fraud and risk analytics, data science</p><p><a class="link" href="mailto:mail@fabiangwinkler.com">mail@fabiangwinkler.com</a></p></div>
+        <div class="span-2 footer__col"><h3>Page</h3><ul><li><a href="#praxis">Profile</a></li><li><a href="#bachelorarbeit">Thesis</a></li><li><a href="#studium">Education</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Profiles</h3><ul><li><a href="https://www.linkedin.com/in/fabian-g-winkler" rel="me noopener">LinkedIn</a></li><li><a href="https://www.xing.com/profile/FabianG_Winkler" rel="me noopener">XING</a></li><li><a href="https://github.com/fgwinkler" rel="me noopener">GitHub</a></li><li><a href="https://www.researchgate.net/profile/Fabian-Georg-Winkler" rel="me noopener">ResearchGate</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Documents</h3><ul><li><a href="../Lebenslauf_Fabian_Winkler.pdf" type="application/pdf" hreflang="de">See my CV (German)</a></li><li><a href="../impressum.html" hreflang="de">Legal notice (German)</a></li><li><a href="../datenschutz.html" hreflang="de">Privacy (German)</a></li><li><a href="../" hreflang="de" lang="de">Deutsch</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Documents</h3><ul><li><a href="../CV_Fabian_Winkler.pdf" type="application/pdf">See my CV</a></li><li><a href="../impressum.html" hreflang="de">Legal notice (German)</a></li><li><a href="../datenschutz.html" hreflang="de">Privacy (German)</a></li><li><a href="../" hreflang="de" lang="de">Deutsch</a></li></ul></div>
       </div>
       <div class="footer__legal">
-        <span>&copy; 2026 Fabian G. Winkler. Product names and logos are trademarks of their owners.</span>
+        <span>&copy; 2026 Fabian G. Winkler</span>
         <a class="credits" href="../credits.html">Photos: Till Niermann and Frank Vincentz, CC BY-SA 3.0 (credits)</a>
       </div>
     </div>
