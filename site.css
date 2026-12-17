@@ -60,3 +60,7 @@
   .closing__links .grid > .footer__col:nth-child(2) { display: none; }
   .closing__cta > .close__media { flex: none; height: 260px; }
 }
+/* die Bildnachweise im Footer: eine Zeile je Foto, darunter der Link zur Seite mit allen Nachweisen */
+.bildnachweise { flex-basis: 100%; display: grid; gap: var(--s-1); justify-items: start; margin: 0; }
+.bildnachweise a { text-decoration: underline; text-underline-offset: 2px; }
+.bildnachweise a:hover { color: var(--ink); }
